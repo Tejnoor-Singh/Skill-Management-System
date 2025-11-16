@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SkillExchange</title>
+    <!-- Updated CSS path to use /static/ -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <!-- Updated link to use Flask route -->
+                <a href="/dashboard">SkillExchange</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/skills-browse">Browse Skills</a></li>
+                <li><a href="/my-skills">My Skills</a></li>
+                <li><a href="/matches">Matches</a></li>
+                <li><a href="/messages">Messages</a></li>
+                <li class="dropdown">
+                    <a href="#profile" class="profile-link">Profile</a>
+                    <div class="dropdown-menu">
+                        <!-- Updated links to use Flask routes -->
+                        <a href="/profile">My Profile</a>
+                        <a href="/settings">Settings</a>
+                        <a href="#logout" id="logoutBtn">Logout</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="dashboard-container">
+        <main class="dashboard-main">
+            <section class="welcome-section">
+                <h1>Welcome back, <span id="userName">User</span>!</h1>
+                <p>Here's your skill exchange overview</p>
+            </section>
+
+            <div class="dashboard-grid">
+                <div class="stat-card">
+                    <h3>My Skills Offered</h3>
+                    <div class="stat-number" id="skillsOffered">3</div>
+                    <!-- Updated link to use Flask route -->
+                    <a href="/my-skills">Manage Skills</a>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Skills I Want</h3>
+                    <div class="stat-number" id="skillsWanted">5</div>
+                    <!-- Updated link to use Flask route -->
+                    <a href="/my-skills">Update List</a>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Active Matches</h3>
+                    <div class="stat-number" id="activeMatches">2</div>
+                    <!-- Updated link to use Flask route -->
+                    <a href="/matches">View Matches</a>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Messages</h3>
+                    <div class="stat-number" id="unreadMessages">1</div>
+                    <!-- Updated link to use Flask route -->
+                    <a href="/messages">Go to Messages</a>
+                </div>
+            </div>
+
+            <section class="dashboard-section">
+                <h2>Recommended Matches</h2>
+                <div class="skills-list" id="recommendedMatches">
+                    <div class="loading">Loading matches...</div>
+                </div>
+            </section>
+
+            <section class="dashboard-section">
+                <h2>Your Active Skills</h2>
+                <div class="skills-list" id="activeSkills">
+                    <div class="loading">Loading skills...</div>
+                </div>
+            </section>
+        </main>
+
+        <aside class="dashboard-sidebar">
+            <div class="sidebar-card">
+                <h3>Quick Actions</h3>
+                <ul>
+                    <!-- Updated links to use Flask routes -->
+                    <li><a href="/post-skill" class="btn btn-secondary">Post a New Skill</a></li>
+                    <li><a href="/skills-browse" class="btn btn-secondary">Browse All Skills</a></li>
+                    <li><a href="/analytics" class="btn btn-secondary">View Analytics</a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h3>Profile Completion</h3>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="profileProgress" style="width: 65%"></div>
+                </div>
+                <p id="profileText">65% complete</p>
+                <!-- Updated link to use Flask route -->
+                <a href="/profile">Complete Profile</a>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 SkillExchange. All rights reserved.</p>
+    </footer>
+
+    <!-- Updated JS path to use /static/ -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

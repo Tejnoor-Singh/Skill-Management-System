@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics Dashboard - SkillExchange</title>
+    <!-- Updated CSS path to use /static/ -->
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <!-- Updated link to use Flask route -->
+                <a href="/dashboard">SkillExchange</a>
+            </div>
+            <ul class="nav-menu">
+                <!-- Updated links to use Flask routes -->
+                <li><a href="/dashboard">Dashboard</a></li>
+                <li><a href="/my-skills">My Skills</a></li>
+                <li><a href="/analytics" class="active">Analytics</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-container">
+        <div class="page-header">
+            <h1>Platform Analytics</h1>
+            <p>Insights into skill trends and platform activity</p>
+        </div>
+
+        <div class="analytics-grid">
+            <div class="stat-card">
+                <h3>Total Users</h3>
+                <div class="stat-number" id="totalUsers">0</div>
+            </div>
+
+            <div class="stat-card">
+                <h3>Skills Posted</h3>
+                <div class="stat-number" id="totalSkills">0</div>
+            </div>
+
+            <div class="stat-card">
+                <h3>Active Matches</h3>
+                <div class="stat-number" id="totalMatches">0</div>
+            </div>
+
+            <div class="stat-card">
+                <h3>Success Rate</h3>
+                <div class="stat-number" id="successRate">0%</div>
+            </div>
+        </div>
+
+        <div class="charts-grid">
+            <div class="chart-container">
+                <h2>Most In-Demand Skills</h2>
+                <canvas id="demandChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h2>Most Offered Skills</h2>
+                <canvas id="offeredChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h2>Platform Growth</h2>
+                <canvas id="growthChart"></canvas>
+            </div>
+
+            <div class="chart-container">
+                <h2>Skills by Category</h2>
+                <canvas id="categoryChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 SkillExchange. All rights reserved.</p>
+    </footer>
+
+    <!-- Updated JS path to use /static/ -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

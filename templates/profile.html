@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - SkillExchange</title>
+    <!-- Updated CSS path to use /static/ -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <!-- Updated link to use Flask route -->
+                <a href="/dashboard">SkillExchange</a>
+            </div>
+            <ul class="nav-menu">
+                <!-- Updated links to use Flask routes -->
+                <li><a href="/dashboard">Dashboard</a></li>
+                <li><a href="/my-skills">My Skills</a></li>
+                <li><a href="/messages">Messages</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-container">
+        <div class="page-header">
+            <h1>My Profile</h1>
+        </div>
+
+        <div class="profile-container">
+            <div class="profile-main">
+                <form id="profileForm" class="profile-form">
+                    <section class="form-section">
+                        <h2>Basic Information</h2>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bio">Bio</label>
+                            <textarea id="bio" name="bio" rows="4" placeholder="Tell others about yourself..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="location">Location</label>
+                            <input type="text" id="location" name="location" placeholder="City, Country">
+                        </div>
+                    </section>
+
+                    <section class="form-section">
+                        <h2>Contact Information</h2>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone (Optional)</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                    </section>
+
+                    <section class="form-section">
+                        <h2>Preferences</h2>
+                        <div class="form-group">
+                            <label for="timezone">Timezone</label>
+                            <select id="timezone" name="timezone">
+                                <option value="UTC">UTC</option>
+                                <option value="EST">Eastern Time</option>
+                                <option value="CST">Central Time</option>
+                                <option value="MST">Mountain Time</option>
+                                <option value="PST">Pacific Time</option>
+                            </select>
+                        </div>
+
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="notifications" name="notifications" checked>
+                            <label for="notifications">Receive email notifications</label>
+                        </div>
+                    </section>
+
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                </form>
+            </div>
+
+            <aside class="profile-sidebar">
+                <div class="profile-card">
+                    <h3>Profile Picture</h3>
+                    <div class="profile-pic-upload">
+                        <img id="profilePic" src="/placeholder.svg?height=200&width=200" alt="Profile Picture">
+                        <input type="file" id="picUpload" accept="image/*" style="display:none">
+                        <button type="button" class="btn btn-secondary" onclick="document.getElementById('picUpload').click()">Change Picture</button>
+                    </div>
+                </div>
+
+                <div class="profile-card">
+                    <h3>Verification</h3>
+                    <ul class="verification-list">
+                        <li><span class="badge">Email Verified</span></li>
+                        <li><span class="badge">Not Verified</span> Phone</li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 SkillExchange. All rights reserved.</p>
+    </footer>
+
+    <!-- Updated JS path to use /static/ -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

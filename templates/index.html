@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillExchange - Share Your Skills, Learn New Ones</title>
+    <!-- Updated CSS path to match new folder structure -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <!-- Updated links to use Flask routes -->
+                <a href="/">SkillExchange</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/" class="active">Home</a></li>
+                <li><a href="/skills-browse">Browse Skills</a></li>
+                <li><a href="/login" class="nav-btn">Login</a></li>
+                <li><a href="/register" class="nav-btn nav-btn-primary">Sign Up</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Share Your Skills, Learn Anything</h1>
+            <p>Connect with a community of learners and experts. Trade skills, grow together, no money needed.</p>
+            <div class="hero-buttons">
+                <!-- Updated links to use Flask routes -->
+                <a href="/register" class="btn btn-primary">Get Started</a>
+                <a href="/skills-browse" class="btn btn-secondary">Explore Skills</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="features">
+        <h2>How It Works</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">1</div>
+                <h3>Post Your Skills</h3>
+                <p>Share what you're good at. Whether it's coding, music, language, or anything else.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">2</div>
+                <h3>Find Matches</h3>
+                <p>Our smart matching system connects you with people who want what you offer.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">3</div>
+                <h3>Exchange & Learn</h3>
+                <p>Connect with matches, exchange skills, and build meaningful relationships.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Start Learning?</h2>
+        <p>Join thousands of skill enthusiasts on SkillExchange</p>
+        <!-- Updated link to use Flask route -->
+        <a href="/register" class="btn btn-large">Sign Up Free</a>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>SkillExchange</h4>
+                <p>A platform for sharing skills and learning together.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <!-- Updated links to use Flask routes -->
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/skills-browse">Browse</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                    <li><a href="#terms">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 SkillExchange. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Updated JS path to match new folder structure -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

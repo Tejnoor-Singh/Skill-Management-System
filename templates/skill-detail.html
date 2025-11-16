@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Details - SkillExchange</title>
+    <!-- Updated CSS path to use /static/ -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <!-- Updated link to use Flask route -->
+                <a href="/dashboard">SkillExchange</a>
+            </div>
+            <ul class="nav-menu">
+                <!-- Updated links to use Flask routes -->
+                <li><a href="/skills-browse">Browse Skills</a></li>
+                <li><a href="/my-skills">My Skills</a></li>
+                <li><a href="/matches">Matches</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-container">
+        <div class="skill-detail" id="skillDetail">
+            <div class="loading">Loading skill details...</div>
+        </div>
+
+        <section class="related-skills">
+            <h2>Related Skills</h2>
+            <div class="skills-grid" id="relatedSkills">
+                <div class="loading">Loading related skills...</div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 SkillExchange. All rights reserved.</p>
+    </footer>
+
+    <!-- Updated JS path to use /static/ -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

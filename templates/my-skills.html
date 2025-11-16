@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Skills - SkillExchange</title>
+    <!-- Updated CSS path to use /static/ -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <!-- Updated link to use Flask route -->
+                <a href="/dashboard">SkillExchange</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/skills-browse">Browse Skills</a></li>
+                <li><a href="/my-skills" class="active">My Skills</a></li>
+                <li><a href="/matches">Matches</a></li>
+                <li><a href="/messages">Messages</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-container">
+        <div class="page-header">
+            <h1>My Skills</h1>
+            <!-- Updated link to use Flask route -->
+            <a href="/post-skill" class="btn btn-primary">Post New Skill</a>
+        </div>
+
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="offered">Skills I Offer</button>
+            <button class="tab-btn" data-tab="wanted">Skills I Want</button>
+        </div>
+
+        <div class="tab-content" id="offered">
+            <div class="skills-management" id="offeredSkills">
+                <div class="loading">Loading your skills...</div>
+            </div>
+        </div>
+
+        <div class="tab-content hidden" id="wanted">
+            <div class="skills-management" id="wantedSkills">
+                <div class="loading">Loading desired skills...</div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 SkillExchange. All rights reserved.</p>
+    </footer>
+
+    <!-- Updated JS path to use /static/ -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Skills - SkillExchange</title>
+    <!-- Updated CSS path to use /static/ -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <!-- Updated link to use Flask route -->
+                <a href="/">SkillExchange</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/skills-browse" class="active">Browse</a></li>
+                <li><a href="/login" class="nav-btn">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-container">
+        <div class="page-header">
+            <h1>Browse Available Skills</h1>
+            <p>Discover skills you can learn from our community</p>
+        </div>
+
+        <div class="search-filters">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search skills...">
+            </div>
+            <div class="filter-group">
+                <select id="categoryFilter">
+                    <option value="">All Categories</option>
+                    <option value="programming">Programming</option>
+                    <option value="languages">Languages</option>
+                    <option value="music">Music</option>
+                    <option value="art">Art & Design</option>
+                    <option value="business">Business</option>
+                    <option value="fitness">Fitness & Sports</option>
+                </select>
+
+                <select id="proficiencyFilter">
+                    <option value="">All Levels</option>
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate">Intermediate</option>
+                    <option value="advanced">Advanced</option>
+                    <option value="expert">Expert</option>
+                </select>
+
+                <select id="typeFilter">
+                    <option value="">All Types</option>
+                    <option value="online">Online</option>
+                    <option value="inperson">In-Person</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+            <div class="loading">Loading skills...</div>
+        </div>
+
+        <div class="pagination">
+            <button class="btn-pagination" id="prevBtn">Previous</button>
+            <span id="pageInfo">Page 1</span>
+            <button class="btn-pagination" id="nextBtn">Next</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 SkillExchange. All rights reserved.</p>
+    </footer>
+
+    <!-- Updated JS path to use /static/ -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

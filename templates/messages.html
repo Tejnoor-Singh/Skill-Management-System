@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages - SkillExchange</title>
+    <!-- Updated CSS path to use /static/ -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <!-- Updated link to use Flask route -->
+                <a href="/dashboard">SkillExchange</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/skills-browse">Browse</a></li>
+                <li><a href="/my-skills">My Skills</a></li>
+                <li><a href="/matches">Matches</a></li>
+                <li><a href="/messages" class="active">Messages</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="messages-container">
+        <aside class="messages-sidebar">
+            <div class="sidebar-header">
+                <h2>Conversations</h2>
+                <input type="text" id="searchConversations" placeholder="Search...">
+            </div>
+            <div class="conversations-list" id="conversationsList">
+                <div class="loading">Loading conversations...</div>
+            </div>
+        </aside>
+
+        <main class="messages-main">
+            <div class="messages-empty" id="messagesEmpty">
+                <p>Select a conversation to view messages</p>
+            </div>
+
+            <div class="chat-area hidden" id="chatArea">
+                <div class="chat-header" id="chatHeader"></div>
+                <div class="messages-list" id="messagesList"></div>
+                <form id="messageForm" class="message-input-form">
+                    <input type="text" id="messageInput" placeholder="Type your message..." required>
+                    <button type="submit" class="btn btn-primary">Send</button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 SkillExchange. All rights reserved.</p>
+    </footer>
+
+    <!-- Updated JS path to use /static/ -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
